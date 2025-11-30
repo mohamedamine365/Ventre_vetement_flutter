@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "627503627080",
+    "project_id": "vetement-dadc5",
+    "storage_bucket": "vetement-dadc5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:627503627080:android:e633802892a4733a77517d",
+        "android_client_info": {
+          "package_name": "com.example.vente_vitment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbenlj_qups0XR6sufJ0Q30epDIrQ4eMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
